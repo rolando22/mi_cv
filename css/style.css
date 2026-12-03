@@ -130,17 +130,17 @@ a {
         width: 100%;
         height: auto;
         gap: 5px;
-        margin: 0 0 3mm;
+        margin: 0 0 2mm;
         font-size: 13pt;
     }
 
     .main {
         width: 100%;
-        gap: 3mm;
+        gap: 2mm;
     }
 
     .main .main__data {
-        gap: 2mm;
+        gap: 1.5mm;
     }
 
     .main__data .data__container {
